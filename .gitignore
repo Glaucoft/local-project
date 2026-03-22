@@ -1,0 +1,27 @@
+data/*
+!data/.gitkeep
+
+# Ambiente virtual
+venv/
+.env/
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Dados (NÃO subir datasets!)
+data/
+
+# Arquivos temporários
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Kaggle credenciais (CRÍTICO)
+.kaggle/
+kaggle.json
